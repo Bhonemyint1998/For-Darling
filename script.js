@@ -27,7 +27,7 @@ function openSite() {
 }
 
 /* TYPING TEXT EFFECT */
-const text = "Happy 23rd Birthday, A Tay Lay (အသေးလေး) ❤️ You are my happiness, my peace, and my forever. I love you so much. You are my forever and always ❤️";
+const text = "Happy 23rd Birthday, A Tay Lay (အသေးလေး) ❤️ You are my happiness, my peace, and my forever. I love you so much. You are my forever and always ခလေးလေးက ကိုကို့ရဲ့ပျော်ရွှင်ရာလေး၊ကိုကို့ရဲ့ ငြိမ်းချမ်းရာ အကြည်ဓာတ်လေးပါ။ ထာဝရ ချစ်မယ်❤️";
 let i = 0;
 
 function typeEffect() {
@@ -39,7 +39,7 @@ function typeEffect() {
 }
 
 /* LIVE COUNTDOWN / UP JOURNEY COUNTER */
-const startDate = new Date("2026-2-1T16:16:58"); // Change this to your actual anniversary date!
+const startDate = new Date("2026-02-01T16:18:58"); // Change this to your actual anniversary date!
 
 function updateCounter() {
     let now = new Date();
